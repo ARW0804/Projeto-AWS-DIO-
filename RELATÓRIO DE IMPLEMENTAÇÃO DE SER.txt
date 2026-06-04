@@ -1,0 +1,40 @@
+# RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÃÇOS AWS
+
+Data: 03/06/2026
+Empresa: Abstergo Industries 
+Responsável: Alisson Wassuaski
+
+## Introdução 
+Este relatório apresenta o processo de implementação de ferramentas na empresa [nome da empresa], realizado por [nome do responsável pelo projeto]. O objetivo do projeto foi elencar 3 serviços AWS, com a finalidade de realizar diminuição de custos imediatos.
+
+## Descrição do Projeto
+O projeto de implementação de ferramentas foi dividido em 3 etapas, cada uma com seus objetivos específicos. A seguir, serão descritas as etapas do projeto:
+
+Etapa 1: 
+- AWS EC2  (Elastic Compute Cloud) 
+- Serviço que disponibiliza os servidores virtuais na Nuvem que é conhecido como instância.
+- É como alugar um computador na internet. Você escolhe o tamanho (processador, memória, espaço) e paga só pelo tempo que usar.
+
+Etapa 2: 
+-  Amazon SNS (Simple Notification Service)
+- O SNS é um serviço de mensageria que permite enviar mensagens para vários destinos ao mesmo tempo, como e-mail, SMS, notificações push e funções Lambda.
+- É como um grupo de WhatsApp. Quem publica manda a mensagem uma vez, e todos os participantes (inscritos) recebem ao mesmo tempo.
+
+Etapa 3: 
+- Cloud Storage (Armazenamento em nuvem)
+- Guardar dados em servidores remotos acessíveis pela internet.
+- Em vez de mantê-los fisicamente no seu computador ou servidor local, fica disponível na nuvem AWS.
+
+
+
+## Conclusão
+A implementação de ferramentas na empresa Abstergo Industries tem como esperado redução de custos, o que aumentarão¡ a eficiência e a produtividade da empresa. Recomenda-se a continuidade da utilização das ferramentas implementadas e a busca por novas tecnologias que possam melhorar ainda mais os processos da empresa.
+
+## Anexos
+
+Para acessar o console AWS
+https://aws.amazon.com/pt/console/
+
+Assinatura do Responsável pelo Projeto:
+
+Alisson Wassuaki
